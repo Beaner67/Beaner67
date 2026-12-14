@@ -1,15 +1,30 @@
-# 💫 About Me:
-🔭 I’m currently working on Expanding the capabilities of Waveform, my music application with webcam hand-tracking controls and Polishing my AI/ML projects<br>👯 I’m looking to collaborate on Open-source projects related to AI, deep learning, or front-end web development.<br>🤝 I’m looking for help with Best practices for full-stack deployment and scaling web applications and Deeper integration of complex NLP models into web platforms<br>🌱 I’m currently learning React.js and Node.js for modern full-stack web development and Advanced MongoDB techniques.<br>
+<!-- Auto-rendered light and dark SVG plates by scripts/render_profile.py and refreshed daily via .github/workflows/update-profile.yml. Keep rows tightly packed with no blank lines so GitHub renders flush architectural spacing. -->
+<div align="center">
+<a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero-light.svg" width="100%" alt="Yoihenba Mongjam - Creative Technologist and AI Engineer" /></picture></a><br>
+<br>
+<a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-portfolio-light.svg" /><img src="./assets/nav-portfolio-light.svg" width="24.8%" alt="01 Portfolio XP" /></picture></a><a href="https://instagram.com/larplabsai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-larplabs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-larplabs-light.svg" /><img src="./assets/nav-larplabs-light.svg" width="24.8%" alt="02 Larp Labs AI on Instagram" /></picture></a><a href="mailto:yoihenmon17@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-email-light.svg" /><img src="./assets/nav-email-light.svg" width="24.8%" alt="03 Direct Email" /></picture></a><a href="https://github.com/Beaner67?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-repos-light.svg" /><img src="./assets/nav-repos-light.svg" width="24.8%" alt="04 All Repositories" /></picture></a><br>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ledger-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ledger-light.svg" /><img src="./assets/ledger-light.svg" width="100%" alt="53-week commit ledger and repository language breakdown" /></picture><br>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/works-head-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/works-head-light.svg" /><img src="./assets/works-head-light.svg" width="100%" alt="Selected Builds" /></picture><br>
+<a href="https://github.com/Beaner67/mc-vtuber-studio-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-01-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-01-light.svg" /><img src="./assets/work-01-light.svg" width="100%" alt="01 mc-vtuber-studio-desktop" /></picture></a><br>
+<a href="https://github.com/khiasu/LIKHIBI-Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-02-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-02-light.svg" /><img src="./assets/work-02-light.svg" width="100%" alt="02 likhibi" /></picture></a><br>
+<a href="https://github.com/Beaner67/floor-ops"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-03-light.svg" /><img src="./assets/work-03-light.svg" width="100%" alt="03 floor-ops" /></picture></a><br>
+<a href="https://github.com/Beaner67/de-cue"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-04-light.svg" /><img src="./assets/work-04-light.svg" width="100%" alt="04 de-cue" /></picture></a><br>
+<a href="https://github.com/Beaner67/waveform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-05-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-05-light.svg" /><img src="./assets/work-05-light.svg" width="100%" alt="05 waveform" /></picture></a><br>
+<a href="https://github.com/Beaner67/pixelpea"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-06-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-06-light.svg" /><img src="./assets/work-06-light.svg" width="100%" alt="06 pixelpea" /></picture></a><br>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/spec-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/spec-light.svg" /><img src="./assets/spec-light.svg" width="100%" alt="Capabilities and Archive" /></picture><br>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer-light.svg" width="100%" alt="Pixel Horizon and Colophon" /></picture>
+</div>
 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Beaner67&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Beaner67&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Beaner67&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-[![](https://komarev.com/ghpvc/?username=Beaner67&icon=0&color=3)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <sub>
+    <a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/">Portfolio XP</a> &nbsp;&middot;&nbsp;
+    <a href="https://pixelpea-phi.vercel.app/">PixelPea</a> &nbsp;&middot;&nbsp;
+    <a href="https://re-imagining-manipur-khongchat.vercel.app">Khongchat</a> &nbsp;&middot;&nbsp;
+    <a href="https://instagram.com/larplabsai">Larp Labs AI (@larplabsai)</a> &nbsp;&middot;&nbsp;
+    <a href="mailto:yoihenmon17@gmail.com">yoihenmon17@gmail.com</a>
+  </sub>
+</p>
