@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" width="900" height="182">
-<title>101 contributions across 14 active weeks</title>
+<title>102 contributions across 14 active weeks</title>
 <style>
   .drift { opacity: 0 }
   @media (prefers-reduced-motion: no-preference) {
@@ -25,7 +25,7 @@
 </defs>
 <rect width="900" height="182" fill="#fae8cb"/>
 <g fill="#30251e" font-family="Georgia,serif" font-size="26">
-  <text x="24" y="36">101 contributions</text>
+  <text x="24" y="36">102 contributions</text>
   <text x="876" y="36" text-anchor="end" font-style="italic">24 active days</text>
 </g>
 <use href="#leaf" transform="translate(28 98) rotate(-22)"/>
@@ -68,7 +68,7 @@
 <use href="#flower" fill="#ed8661" transform="translate(807 67) rotate(1776) scale(0.672)"/>
 <use href="#flower" fill="#cf3826" transform="translate(840 68) rotate(1850) scale(0.865)"/>
 <use href="#flower" fill="#cf3826" transform="translate(856 128) rotate(1887) scale(0.818)"/>
-<use href="#flower" fill="#ed8661" transform="translate(872 79) rotate(1924) scale(0.672)"/>
+<use href="#flower" fill="#ed8661" transform="translate(872 79) rotate(1924) scale(0.698)"/>
 <g transform="translate(677 74)"><g class="drift" style="animation-delay:-0.0s"><use href="#petal" fill="#cf3826" transform="scale(.56)"/></g></g>
 <g transform="translate(693 121)"><g class="drift" style="animation-delay:-1.9s"><use href="#petal" fill="#cf3826" transform="scale(.56)"/></g></g>
 <g transform="translate(726 113)"><g class="drift" style="animation-delay:-3.8s"><use href="#petal" fill="#cf3826" transform="scale(.56)"/></g></g>
