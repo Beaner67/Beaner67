@@ -505,10 +505,7 @@ def render_works_head(theme_name, t):
     css = font_face_css(["mono-400", "mono-600"])
     body = f"""
   <rect x="0" y="0" width="{W}" height="44" fill="{t['surface']}"/>
-  <line x1="0.5" y1="0.5" x2="{W - 0.5}" y2="0.5" stroke="{t['frame']}" stroke-width="1"/>
-  <line x1="0.5" y1="0" x2="0.5" y2="44" stroke="{t['frame']}" stroke-width="1"/>
-  <line x1="{W - 0.5}" y1="0" x2="{W - 0.5}" y2="44" stroke="{t['frame']}" stroke-width="1"/>
-  <line x1="0" y1="43.5" x2="{W}" y2="43.5" stroke="{t['frame']}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="{W - 1}" height="43" fill="none" stroke="{t['frame']}" stroke-width="1"/>
   <text x="24" y="26" font-family="{MONO}" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="{t['ink']}">03 / SELECTED BUILDS</text>
   <text x="856" y="26" text-anchor="end" font-family="{MONO}" font-size="9.8" font-weight="400" letter-spacing="1.1" fill="{t['muted']}">ORIGINAL WORKS · CLICK ANY ROW TO OPEN SOURCE</text>
 """
@@ -517,13 +514,10 @@ def render_works_head(theme_name, t):
 
 def render_work_row(theme_name, t, item, is_last):
     css = font_face_css(["serif", "mono-400", "mono-500", "mono-600", "sans-400"])
-    bottom_stroke = t["frame"] if is_last else t["rule"]
     badge_color = t[item["badge_color"]]
     body = f"""
   <rect x="0" y="0" width="{W}" height="74" fill="{t['bg']}"/>
-  <line x1="0.5" y1="0" x2="0.5" y2="74" stroke="{t['frame']}" stroke-width="1"/>
-  <line x1="{W - 0.5}" y1="0" x2="{W - 0.5}" y2="74" stroke="{t['frame']}" stroke-width="1"/>
-  <line x1="0" y1="73.5" x2="{W}" y2="73.5" stroke="{bottom_stroke}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="{W - 1}" height="73" fill="none" stroke="{t['frame']}" stroke-width="1"/>
 
   <text x="24" y="45" font-family="{SERIF}" font-size="28" fill="{t['muted']}">{escape(item['num'])}</text>
   <rect x="68" y="20" width="34" height="34" fill="{t['surface']}" stroke="{t['rule']}" stroke-width="1"/>

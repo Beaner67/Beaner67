@@ -4,9 +4,7 @@
 </style>
 
   <rect x="0" y="0" width="880" height="74" fill="#0E1116"/>
-  <line x1="0.5" y1="0" x2="0.5" y2="74" stroke="#3A4354" stroke-width="1"/>
-  <line x1="879.5" y1="0" x2="879.5" y2="74" stroke="#3A4354" stroke-width="1"/>
-  <line x1="0" y1="73.5" x2="880" y2="73.5" stroke="#28303C" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="879" height="73" fill="none" stroke="#3A4354" stroke-width="1"/>
 
   <text x="24" y="45" font-family="'Instrument Serif', Georgia, serif" font-size="28" fill="#7A756C">03</text>
   <rect x="68" y="20" width="34" height="34" fill="#151A22" stroke="#28303C" stroke-width="1"/>
