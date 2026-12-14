@@ -501,6 +501,18 @@ def work_glyph(kind, t):
     )
 
 
+def render_arcade_head(theme_name, t):
+    css = font_face_css(["mono-400", "mono-600"])
+    body = f"""
+  <rect x="0" y="0" width="{W}" height="38" fill="{t['surface']}"/>
+  <rect x="0.5" y="0.5" width="{W - 1}" height="37" fill="none" stroke="{t['frame']}" stroke-width="1"/>
+  <rect x="24" y="15.5" width="7" height="7" fill="{t['accent']}"/>
+  <text x="39" y="22.5" font-family="{MONO}" font-size="10.2" font-weight="600" letter-spacing="1.5" fill="{t['ink']}">ARCADE REPLAY / PAC-MAN</text>
+  <text x="856" y="22.5" text-anchor="end" font-family="{MONO}" font-size="9.5" font-weight="400" letter-spacing="1.1" fill="{t['muted']}">ANIMATED FROM BEANER67 COMMITS</text>
+"""
+    return wrap_svg(W, 38, css, body, "Pac-Man Contribution Replay Header")
+
+
 def render_works_head(theme_name, t):
     css = font_face_css(["mono-400", "mono-600"])
     body = f"""
@@ -729,6 +741,7 @@ def main():
         outputs = {
             f"hero-{theme_name}.svg": render_hero(theme_name, t, data),
             f"ledger-{theme_name}.svg": render_ledger(theme_name, t, data),
+            f"arcade-head-{theme_name}.svg": render_arcade_head(theme_name, t),
             f"works-head-{theme_name}.svg": render_works_head(theme_name, t),
             f"spec-{theme_name}.svg": render_spec(theme_name, t),
             f"footer-{theme_name}.svg": render_footer(theme_name, t, data),

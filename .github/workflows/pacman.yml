@@ -1,0 +1,63 @@
+name: Generate Pac-Man Contribution Graph
+
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/pacman.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  pacman:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Generate Pac-Man SVGs for Beaner67
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          games: "pacman"
+          player_style: "opportunistic"
+          hide_month_labels: "false"
+
+      - name: Align SVG viewBox and palette with profile design
+        run: |
+          python3 - <<'PY'
+          import re
+          themes = [
+              ("dist/pacman-contribution-graph.svg", "#ffffff", "#F3EFE7", "#1B1B18"),
+              ("dist/pacman-contribution-graph-dark.svg", "#0d1117", "#0E1116", "#3A4354"),
+          ]
+          for path, old_bg, new_bg, border in themes:
+              with open(path, "r", encoding="utf-8") as f:
+                  svg = f.read()
+              m = re.search(r'<svg[^>]*\bwidth="(\d+)"[^>]*\bheight="(\d+)"', svg)
+              if m:
+                  w, h = int(m.group(1)), int(m.group(2))
+                  if "viewBox=" not in svg[:200]:
+                      svg = svg.replace(
+                          f'width="{w}" height="{h}"',
+                          f'viewBox="0 0 {w} {h}" width="{w}" height="{h}"',
+                          1,
+                      )
+                  svg = svg.replace(f'fill="{old_bg}"', f'fill="{new_bg}"', 1)
+                  frame = f'<rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="none" stroke="{border}" stroke-width="1"/></svg>'
+                  svg = svg.replace("</svg>", frame)
+              with open(path, "w", encoding="utf-8") as f:
+                  f.write(svg)
+          PY
+
+      - name: Push SVGs to pacman-output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: pacman-output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
