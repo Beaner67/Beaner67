@@ -1,33 +1,50 @@
-<!-- Auto-rendered light and dark SVG plates by scripts/render_profile.py and refreshed daily via .github/workflows/update-profile.yml. Keep rows tightly packed with no blank lines so GitHub renders flush architectural spacing. -->
-<div align="center">
-<a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" /><img src="./assets/hero-light.svg" width="100%" alt="Yoihenba Mongjam - Creative Technologist and AI Engineer" /></picture></a><br>
-<br>
-<a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-portfolio-light.svg" /><img src="./assets/nav-portfolio-light.svg" width="24.8%" alt="01 Portfolio XP" /></picture></a><a href="https://instagram.com/larplabsai"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-larplabs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-larplabs-light.svg" /><img src="./assets/nav-larplabs-light.svg" width="24.8%" alt="02 Larp Labs AI on Instagram" /></picture></a><a href="mailto:yoihenmon17@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-email-light.svg" /><img src="./assets/nav-email-light.svg" width="24.8%" alt="03 Direct Email" /></picture></a><a href="https://github.com/Beaner67?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/nav-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/nav-repos-light.svg" /><img src="./assets/nav-repos-light.svg" width="24.8%" alt="04 All Repositories" /></picture></a><br>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ledger-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/ledger-light.svg" /><img src="./assets/ledger-light.svg" width="100%" alt="53-week commit ledger and repository language breakdown" /></picture><br>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/arcade-head-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/arcade-head-light.svg" /><img src="./assets/arcade-head-light.svg" width="100%" alt="Pac-Man Contribution Replay" /></picture><br>
-<picture data-importer="pacman"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beaner67/Beaner67/pacman-output/pacman-contribution-graph-dark.svg?game=pacman" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Beaner67/Beaner67/pacman-output/pacman-contribution-graph.svg?game=pacman" /><img alt="pacman contribution graph" width="100%" src="https://raw.githubusercontent.com/Beaner67/Beaner67/pacman-output/pacman-contribution-graph.svg?game=pacman" /></picture><br>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/works-head-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/works-head-light.svg" /><img src="./assets/works-head-light.svg" width="100%" alt="Selected Builds" /></picture><br>
-<a href="https://github.com/Beaner67/mc-vtuber-studio-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-01-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-01-light.svg" /><img src="./assets/work-01-light.svg" width="100%" alt="01 mc-vtuber-studio-desktop" /></picture></a><br>
-<a href="https://github.com/khiasu/LIKHIBI-Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-02-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-02-light.svg" /><img src="./assets/work-02-light.svg" width="100%" alt="02 likhibi" /></picture></a><br>
-<a href="https://github.com/Beaner67/floor-ops"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-03-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-03-light.svg" /><img src="./assets/work-03-light.svg" width="100%" alt="03 floor-ops" /></picture></a><br>
-<a href="https://github.com/Beaner67/de-cue"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-04-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-04-light.svg" /><img src="./assets/work-04-light.svg" width="100%" alt="04 de-cue" /></picture></a><br>
-<a href="https://github.com/Beaner67/waveform"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-05-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-05-light.svg" /><img src="./assets/work-05-light.svg" width="100%" alt="05 waveform" /></picture></a><br>
-<a href="https://github.com/Beaner67/pixelpea"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/work-06-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/work-06-light.svg" /><img src="./assets/work-06-light.svg" width="100%" alt="06 pixelpea" /></picture></a><br>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/spec-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/spec-light.svg" /><img src="./assets/spec-light.svg" width="100%" alt="Capabilities and Archive" /></picture><br>
-<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" /><img src="./assets/footer-light.svg" width="100%" alt="Pixel Horizon and Colophon" /></picture>
-</div>
+<a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><img src="./assets/loktak.webp" width="100%" alt="Cherry blossoms over Loktak Lake, Manipur. Open my portfolio."></a>
 
 <p align="center">
-  <sub>
-    <a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/">Portfolio XP</a> &nbsp;&middot;&nbsp;
-    <a href="https://pixelpea-phi.vercel.app/">PixelPea</a> &nbsp;&middot;&nbsp;
-    <a href="https://re-imagining-manipur-khongchat.vercel.app">Khongchat</a> &nbsp;&middot;&nbsp;
-    <a href="https://instagram.com/larplabsai">Larp Labs AI (@larplabsai)</a> &nbsp;&middot;&nbsp;
-    <a href="mailto:yoihenmon17@gmail.com">yoihenmon17@gmail.com</a>
-  </sub>
+  <a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><b>Portfolio XP</b></a> &nbsp; · &nbsp;
+  <a href="https://instagram.com/larplabsai">Larp Labs AI</a> &nbsp; · &nbsp;
+  <a href="mailto:yoihenmon17@gmail.com">Email</a> &nbsp; · &nbsp;
+  <a href="https://github.com/Beaner67?tab=repositories">Repositories</a>
 </p>
+
+I'm a creative technologist and AI engineer from Manipur. I built two ways to perform with a webcam. In **[Waveform](https://github.com/Beaner67/waveform)**, you play chords with your hands. In **[MC VTuber Studio](https://github.com/Beaner67/mc-vtuber-studio-desktop)**, your movements animate a Minecraft skin or a VRM avatar in OBS.
+
+### Selected work
+
+**[Likhibi](https://github.com/khiasu/LIKHIBI-Hackathon)** · A Nagamese keyboard and offline translator. Speakers can choose which phrases to share with the project.
+
+**[Khongchat](https://re-imagining-manipur-khongchat.vercel.app)** · Plan a trip through Manipur offline and collect local crafts in a digital passport.
+
+**[PixelPea](https://pixelpea-phi.vercel.app/)** · A browser image editor with layers, Bézier curves and a Windows 98 interface. [Source](https://github.com/Beaner67/pixelpea)
+
+**[Floor Ops](https://github.com/Beaner67/floor-ops)** · Turns restaurant camera footage into staff tasks and checks when the work is done.
+
+**[De-Cue](https://github.com/Beaner67/de-cue)** · My thesis explores whether gaze, speech and response timing can reveal AI assistance during video interviews.
+
+<details>
+<summary>Background and other projects</summary>
+
+I study computer science and engineering at St. Joseph University, Chumoukedima (class of 2027). I spent June and July 2026 as a data operations intern at Akumen AI.
+
+I use Python, MediaPipe and YOLO for vision, TypeScript and Rust for desktop apps, and Web Audio and Canvas for browser experiments.
+
+[CareerNova AI](https://github.com/Beaner67/careernova-ai) explains how it matches students to occupations using O*NET. In [Angry Block](https://github.com/Beaner67/AngryBlockMod-1.21.1), Minecraft blocks can disappear or punch back.
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cherry-dark.svg">
+  <img src="./assets/cherry-light.svg" width="100%" alt="GitHub contributions over the past year, from oldest to newest. One blossom per active week, with larger flowers for more contributions.">
+</picture>
+
+<p align="center"><em>One blossom per active week. Larger flowers mark busier weeks.</em></p>
+
+<details>
+<summary>Watch the contribution replay</summary>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Beaner67/Beaner67/pacman-output/pacman-contribution-graph-dark.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/Beaner67/Beaner67/pacman-output/pacman-contribution-graph.svg" alt="Arcade replay of my GitHub contribution history">
+</picture>
+
+</details>

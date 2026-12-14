@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" width="900" height="182">
+<title>100 contributions across 14 active weeks</title>
+<defs>
+  <g id="petal">
+    <path d="M0 1C-10 -5 -10 -16 -3 -16L0 -13L3 -16C10 -16 10 -5 0 1" stroke="#84291e" stroke-width=".6"/>
+    <path d="M0 0L-2 -8M0 0L2 -6" stroke="#ffdc99" stroke-width=".75"/>
+    <circle cx="-2" cy="-8" r="1" fill="#ffe8b4"/>
+  </g>
+  <g id="flower"><use href="#petal" transform="rotate(0)"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="2.3" fill="#ffdc99"/></g>
+  <g id="leaf">
+    <path d="M0 0Q10 -16 29 -8Q16 7 0 0" fill="#7fa6a0"/>
+    <path d="M0 0L24 -7" stroke="#142d34" stroke-width=".7"/>
+  </g>
+</defs>
+<rect width="900" height="182" fill="#142d34"/>
+<g fill="#f3dbb5" font-family="Georgia,serif" font-size="26">
+  <text x="24" y="36">100 contributions</text>
+  <text x="876" y="36" text-anchor="end" font-style="italic">24 active days</text>
+</g>
+<use href="#leaf" transform="translate(28 98) rotate(-22)"/>
+<use href="#leaf" transform="translate(77 104) rotate(25)"/>
+<use href="#leaf" transform="translate(125 105) rotate(-28)"/>
+<use href="#leaf" transform="translate(174 105) rotate(31)"/>
+<use href="#leaf" transform="translate(223 98) rotate(-34)"/>
+<path d="M261 95q10 0 10 27" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<use href="#leaf" transform="translate(320 88) rotate(-40)"/>
+<use href="#leaf" transform="translate(369 94) rotate(43)"/>
+<use href="#leaf" transform="translate(418 93) rotate(-46)"/>
+<path d="M440 102q10 0 10 -23" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<use href="#leaf" transform="translate(466 104) rotate(49)"/>
+<use href="#leaf" transform="translate(515 103) rotate(-52)"/>
+<path d="M537 108q10 0 10 -29" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<use href="#leaf" transform="translate(564 108) rotate(55)"/>
+<use href="#leaf" transform="translate(612 98) rotate(-23)"/>
+<path d="M651 98q10 0 10 24" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M667 96q10 0 10 -22" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M683 92q10 0 10 29" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M700 88q10 0 10 -27" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M716 88q10 0 10 25" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M748 93q10 0 10 21" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M765 94q10 0 10 -28" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M797 91q10 0 10 -24" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M830 97q10 0 10 -29" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M846 101q10 0 10 27" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<path d="M862 104q10 0 10 -25" fill="none" stroke="#f3dbb5" stroke-width="1.4"/>
+<polyline points="0,102 28,98 44,103 60,105 77,104 93,102 109,103 125,105 142,108 158,108 174,105 190,101 207,98 223,98 239,98 255,98 271,95 288,91 304,88 320,88 336,90 353,93 369,94 385,92 401,91 418,93 434,97 450,102 466,104 482,104 499,103 515,103 531,105 547,108 564,108 580,106 596,102 612,98 629,97 645,98 661,98 677,96 693,92 710,88 726,88 742,90 758,93 775,94 791,93 807,91 823,93 840,97 856,101 872,104 900,96" stroke="#f3dbb5" stroke-width="3" fill="none"/>
+<use href="#flower" fill="#ed8661" transform="translate(271 122) rotate(555) scale(0.561)"/>
+<use href="#flower" fill="#ed8661" transform="translate(450 79) rotate(962) scale(0.607)"/>
+<use href="#flower" fill="#cf3826" transform="translate(547 79) rotate(1184) scale(0.783)"/>
+<use href="#flower" fill="#ed8661" transform="translate(661 122) rotate(1443) scale(0.642)"/>
+<use href="#flower" fill="#cf3826" transform="translate(677 74) rotate(1480) scale(0.818)"/>
+<use href="#flower" fill="#cf3826" transform="translate(693 121) rotate(1517) scale(0.865)"/>
+<use href="#flower" fill="#ed8661" transform="translate(710 61) rotate(1554) scale(0.561)"/>
+<use href="#flower" fill="#cf3826" transform="translate(726 113) rotate(1591) scale(0.970)"/>
+<use href="#flower" fill="#ed8661" transform="translate(758 114) rotate(1665) scale(0.607)"/>
+<use href="#flower" fill="#ed8661" transform="translate(775 66) rotate(1702) scale(0.642)"/>
+<use href="#flower" fill="#ed8661" transform="translate(807 67) rotate(1776) scale(0.672)"/>
+<use href="#flower" fill="#cf3826" transform="translate(840 68) rotate(1850) scale(0.865)"/>
+<use href="#flower" fill="#cf3826" transform="translate(856 128) rotate(1887) scale(0.818)"/>
+<use href="#flower" fill="#ed8661" transform="translate(872 79) rotate(1924) scale(0.642)"/>
+<g font-family="Georgia,serif" font-size="16" fill="#f3dbb5">
+  <text x="24" y="168">Dec 2025</text>
+  <text x="876" y="168" text-anchor="end">Dec 2026</text>
+</g>
+</svg>
