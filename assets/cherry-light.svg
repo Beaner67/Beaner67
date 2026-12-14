@@ -1,5 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" width="900" height="182">
 <title>101 contributions across 14 active weeks</title>
+<style>
+  .drift { opacity: 0 }
+  @media (prefers-reduced-motion: no-preference) {
+    .drift { animation: fall 7s ease-in-out infinite }
+    @keyframes fall {
+      15% { opacity: .85 }
+      55% { transform: translate(-17px, 24px) rotate(95deg); opacity: .75 }
+      100% { transform: translate(-12px, 49px) rotate(170deg); opacity: 0 }
+    }
+  }
+</style>
 <defs>
   <g id="petal">
     <path d="M0 1C-10 -5 -10 -16 -3 -16L0 -13L3 -16C10 -16 10 -5 0 1" stroke="#84291e" stroke-width=".6"/>
@@ -58,6 +69,10 @@
 <use href="#flower" fill="#cf3826" transform="translate(840 68) rotate(1850) scale(0.865)"/>
 <use href="#flower" fill="#cf3826" transform="translate(856 128) rotate(1887) scale(0.818)"/>
 <use href="#flower" fill="#ed8661" transform="translate(872 79) rotate(1924) scale(0.672)"/>
+<g transform="translate(677 74)"><g class="drift" style="animation-delay:-0.0s"><use href="#petal" fill="#cf3826" transform="scale(.56)"/></g></g>
+<g transform="translate(693 121)"><g class="drift" style="animation-delay:-1.9s"><use href="#petal" fill="#cf3826" transform="scale(.56)"/></g></g>
+<g transform="translate(726 113)"><g class="drift" style="animation-delay:-3.8s"><use href="#petal" fill="#cf3826" transform="scale(.56)"/></g></g>
+<g transform="translate(840 68)"><g class="drift" style="animation-delay:-5.7s"><use href="#petal" fill="#cf3826" transform="scale(.56)"/></g></g>
 <g font-family="Georgia,serif" font-size="16" fill="#30251e">
   <text x="24" y="168">Dec 2025</text>
   <text x="876" y="168" text-anchor="end">Dec 2026</text>

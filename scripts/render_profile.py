@@ -1,6 +1,7 @@
 """Draw one cherry blossom per active week, oldest on the left."""
 import json
 import math
+from html import escape
 from datetime import date
 from pathlib import Path
 
@@ -19,6 +20,17 @@ def render(data, dark):
     petals = "".join(f'<use href="#petal" transform="rotate({a})"/>' for a in range(0, 360, 72))
     parts = [f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 182" width="900" height="182">
 <title>{sum(counts)} contributions across {sum(c > 0 for c in counts)} active weeks</title>
+<style>
+  .drift {{ opacity: 0 }}
+  @media (prefers-reduced-motion: no-preference) {{
+    .drift {{ animation: fall 7s ease-in-out infinite }}
+    @keyframes fall {{
+      15% {{ opacity: .85 }}
+      55% {{ transform: translate(-17px, 24px) rotate(95deg); opacity: .75 }}
+      100% {{ transform: translate(-12px, 49px) rotate(170deg); opacity: 0 }}
+    }}
+  }}
+</style>
 <defs>
   <g id="petal">
     <path d="M0 1C-10 -5 -10 -16 -3 -16L0 -13L3 -16C10 -16 10 -5 0 1" stroke="#84291e" stroke-width=".6"/>
@@ -37,6 +49,7 @@ def render(data, dark):
   <text x="876" y="36" text-anchor="end" font-style="italic">{data['active_days']} active days</text>
 </g>"""]
     flowers = []
+    falling = []
     points = []
     for i, count in enumerate(counts):
         x = round(28 + 844 * i / max(1, len(counts) - 1))
@@ -47,6 +60,13 @@ def render(data, dark):
             offset = side * (21 + (i * 7) % 9)
             size = 0.45 + 0.52 * math.sqrt(count / peak)
             color = "#cf3826" if count * 3 >= peak else "#ed8661"
+            if count >= peak * 0.5 and len(falling) < 4:
+                delay = len(falling) * 1.9
+                falling.append(
+                    f'<g transform="translate({x} {y+offset})">'
+                    f'<g class="drift" style="animation-delay:-{delay:.1f}s">'
+                    f'<use href="#petal" fill="{color}" transform="scale(.56)"/></g></g>'
+                )
             parts.append(f'<path d="M{x-10} {y}q10 0 10 {offset}" fill="none" stroke="{ink}" stroke-width="1.4"/>')
             flowers.append(f'<use href="#flower" fill="{color}" transform="translate({x} {y+offset}) rotate({i*37}) scale({size:.3f})"/>')
         elif i % 3 == 0:
@@ -55,6 +75,7 @@ def render(data, dark):
     branch = " ".join(points)
     parts.append(f'<polyline points="0,102 {branch} 900,96" stroke="{ink}" stroke-width="3" fill="none"/>')
     parts.extend(flowers)
+    parts.extend(falling)
     parts.append(f"""<g font-family="Georgia,serif" font-size="16" fill="{ink}">
   <text x="24" y="168">{start:%b %Y}</text>
   <text x="876" y="168" text-anchor="end">{end:%b %Y}</text>
@@ -63,8 +84,22 @@ def render(data, dark):
     return "\n".join(parts) + "\n"
 
 
+def update_languages(languages):
+    readme = ROOT / "README.md"
+    before, rest = readme.read_text(encoding="utf-8").split("<!-- languages -->")
+    _, after = rest.split("<!-- /languages -->")
+    shares = " · ".join(
+        f"{escape(item['name'])} **{item['pct']:.1f}%**" for item in languages
+    )
+    readme.write_text(
+        f"{before}<!-- languages -->\nShare of code by bytes across my public projects\n\n"
+        f"{shares}\n<!-- /languages -->{after}", encoding="utf-8"
+    )
+
+
 if __name__ == "__main__":
     data = json.loads((ROOT / "data/github_data.json").read_text(encoding="utf-8"))
+    update_languages(data["languages"])
     for theme in ("light", "dark"):
         output = ROOT / "assets" / f"cherry-{theme}.svg"
         output.write_text(render(data, theme == "dark"), encoding="utf-8")
