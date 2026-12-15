@@ -1,4 +1,5 @@
 <a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><img src="./assets/loktak.webp" width="100%" alt="Cherry blossoms over Loktak Lake, Manipur. Open my portfolio."></a>
+<img src="./assets/plates/masthead.svg" width="100%" alt="Yoihenba Mongjam, creative technologist and AI engineer from Manipur. I build tools for making music, drawing and performing on camera.">
 
 <p align="center">
   <a href="https://my-portfolio-nu-bice-6qnhidin2d.vercel.app/"><b>Portfolio XP</b></a> &nbsp; · &nbsp;
@@ -7,21 +8,24 @@
   <a href="https://github.com/Beaner67?tab=repositories">Repositories</a>
 </p>
 
-I'm a creative technologist and AI engineer from Manipur. I build tools for making music, drawing and performing on camera.
+<img src="./assets/plates/section-work.svg" width="100%" alt="01 Selected work, two views of Loktak Lake">
 
-### Two views of Loktak Lake
+<a href="https://re-imagining-manipur-khongchat.vercel.app/"><img src="./assets/plates/card-khongchat.svg" width="49%" alt="Khongchat, a travel planner. Opens on a photograph of the lake. Plan a trip through Manipur offline and collect local crafts in a digital passport."></a> <a href="https://pixelpea-phi.vercel.app/"><img src="./assets/plates/card-pixelpea.svg" width="49%" alt="PixelPea, an image editor. A browser image editor with layers, Bézier curves and a Windows 98 interface."></a>
 
-<a href="https://re-imagining-manipur-khongchat.vercel.app/"><img src="./assets/khongchat.webp" width="49%" alt="Open Khongchat, a travel planner showing a photograph of Loktak Lake"></a> <a href="https://pixelpea-phi.vercel.app/"><img src="./assets/pixelpea.webp" width="49%" alt="Open PixelPea, shown editing the cherry blossom cover"></a>
+<p align="center">
+  Khongchat: <a href="https://re-imagining-manipur-khongchat.vercel.app/">live</a> · <a href="https://github.com/Beaner67/re-imagining-manipur-khongchat">source</a>
+  &nbsp; &nbsp; / &nbsp; &nbsp;
+  PixelPea: <a href="https://pixelpea-phi.vercel.app/">live</a> · <a href="https://github.com/Beaner67/pixelpea">source</a>
+</p>
 
-**[Khongchat](https://re-imagining-manipur-khongchat.vercel.app/)** opens on a photograph of the lake. Plan a trip through Manipur offline and collect local crafts in a digital passport. [Source](https://github.com/Beaner67/re-imagining-manipur-khongchat)
+<img src="./assets/plates/section-camera.svg" width="100%" alt="02 Camera experiments">
 
-**[PixelPea](https://pixelpea-phi.vercel.app/)** is a browser image editor with layers, Bézier curves and a Windows 98 interface. I opened the cover illustration in it for this screenshot. [Source](https://github.com/Beaner67/pixelpea)
+<a href="https://github.com/Beaner67/mc-vtuber-studio-desktop"><img src="./assets/plates/entry-vtuber.svg" width="100%" alt="MC VTuber Studio. Animate a Minecraft skin or VRM avatar with your webcam and stream it through OBS."></a>
+<p align="right"><a href="https://github.com/Beaner67/mc-vtuber-studio-desktop/releases/latest">Latest release</a></p>
 
-### Camera experiments
+<a href="https://github.com/Beaner67/waveform"><img src="./assets/plates/entry-waveform.svg" width="100%" alt="Waveform. Hold a chord with your left hand and pinch a note with your right. You can also play with a mouse."></a>
 
-**[MC VTuber Studio](https://github.com/Beaner67/mc-vtuber-studio-desktop)** · Animate a Minecraft skin or VRM avatar with your webcam and stream it through OBS. [Latest release](https://github.com/Beaner67/mc-vtuber-studio-desktop/releases/latest)
-
-**[Waveform](https://github.com/Beaner67/waveform)** · Hold a chord with your left hand and pinch a note with your right. You can also play with a mouse.
+<img src="./assets/plates/section-more.svg" width="100%" alt="03 More projects">
 
 <details>
 <summary>Language tools, research and other projects</summary>
@@ -38,9 +42,8 @@ I'm a creative technologist and AI engineer from Manipur. I build tools for maki
 
 </details>
 
-### Tools and activity
-
-**Vision** · Python, MediaPipe, YOLO &nbsp; / &nbsp; **Desktop** · TypeScript, Rust &nbsp; / &nbsp; **Browser** · Web Audio, Canvas
+<img src="./assets/plates/section-tools.svg" width="100%" alt="04 Tools and activity">
+<img src="./assets/plates/stack.svg" width="100%" alt="Tools: vision with Python, MediaPipe and YOLO; desktop with TypeScript and Rust; browser with Web Audio and Canvas.">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cherry-dark.svg">
@@ -71,3 +74,5 @@ I study computer science and engineering at St. Joseph University, Chumoukedima 
 </picture>
 
 </details>
+
+<a href="mailto:yoihenmon17@gmail.com"><img src="./assets/plates/closing.svg" width="100%" alt="Say hello: yoihenmon17@gmail.com"></a>
