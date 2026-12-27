@@ -58,7 +58,7 @@
 <!-- languages -->
 Share of code by bytes across my public projects
 
-TypeScript **42.8%** · Jupyter Notebook **17.9%** · Python **14.4%** · JavaScript **11.2%** · Other **13.7%**
+TypeScript **49.4%** · Jupyter Notebook **15.8%** · Python **12.7%** · JavaScript **9.9%** · Other **12.2%**
 <!-- /languages -->
 
 I study computer science and engineering at St. Joseph University, Chumoukedima (class of 2027). I spent June and July 2026 as a data operations intern at Akumen AI.

@@ -1,12 +1,13 @@
 {
   "username": "Beaner67",
-  "updated_at": "2026-12-26",
-  "total_contributions": 102,
-  "total_commits": 84,
-  "active_days": 24,
+  "updated_at": "2026-12-27",
+  "total_contributions": 104,
+  "total_commits": 85,
+  "active_days": 25,
   "max_day_count": 11,
-  "original_repos_count": 12,
+  "original_repos_count": 13,
   "repo_stars": {
+    "carry": 0,
     "Beaner67": 0,
     "mc-vtuber-studio-desktop": 4,
     "mc-vtuber-studio": 1,
@@ -24,68 +25,31 @@
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 1159990,
-      "pct": 42.8
+      "bytes": 1518389,
+      "pct": 49.4
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 484787,
-      "pct": 17.9
+      "pct": 15.8
     },
     {
       "name": "Python",
       "bytes": 390338,
-      "pct": 14.4
+      "pct": 12.7
     },
     {
       "name": "JavaScript",
       "bytes": 302834,
-      "pct": 11.2
+      "pct": 9.9
     },
     {
       "name": "Other",
-      "bytes": 370656,
-      "pct": 13.7
+      "bytes": 374248,
+      "pct": 12.2
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-21",
-        "count": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -2006,8 +1970,15 @@
       },
       {
         "date": "2026-12-26",
-        "count": 0,
+        "count": 2,
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
+        "count": 0,
+        "weekday": 0
       }
     ]
   ]
